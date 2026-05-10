@@ -1,0 +1,5 @@
+name: astrbot_plugin_command-pro
+desc: Search Jiupamiao Prompt Market and import prompts as AstrBot personas.
+version: v0.1.0
+author: Codex
+repo: https://github.com/example/astrbot_plugin_command-pro

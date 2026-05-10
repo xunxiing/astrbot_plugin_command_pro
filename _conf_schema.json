@@ -1,0 +1,52 @@
+{
+  "base_url": {
+    "description": "Jiupamiao market base URL",
+    "type": "string",
+    "default": "https://jiupamiao.asia"
+  },
+  "market_path": {
+    "description": "Market page path",
+    "type": "string",
+    "default": "/market"
+  },
+  "request_timeout_seconds": {
+    "description": "HTTP request timeout in seconds",
+    "type": "int",
+    "default": 20
+  },
+  "index_refresh_minutes": {
+    "description": "Refresh index cache when older than this window",
+    "type": "int",
+    "default": 20
+  },
+  "search_result_limit": {
+    "description": "Maximum search results returned to the user",
+    "type": "int",
+    "default": 8
+  },
+  "default_per_page": {
+    "description": "Market pagination size used during crawling",
+    "type": "int",
+    "default": 24
+  },
+  "persona_folder_name": {
+    "description": "Target AstrBot persona folder name",
+    "type": "string",
+    "default": "personas"
+  },
+  "persona_id_prefix": {
+    "description": "Prefix for imported persona ids",
+    "type": "string",
+    "default": "jp"
+  },
+  "hide_nsfw": {
+    "description": "Hide NSFW entries during crawling",
+    "type": "bool",
+    "default": true
+  },
+  "enable_debug_logging": {
+    "description": "Enable verbose plugin logs",
+    "type": "bool",
+    "default": false
+  }
+}
